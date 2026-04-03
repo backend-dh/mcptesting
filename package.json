@@ -1,0 +1,33 @@
+{
+  "name": "mcptesting",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Node.js backend starter project.",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js",
+    "lint": "eslint ."
+  },
+  "keywords": [
+    "nodejs",
+    "starter",
+    "backend",
+    "express"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "dotenv": "^16.6.1",
+    "express": "^5.1.0",
+    "pg": "^8.14.1"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.25.1",
+    "eslint": "^9.25.1",
+    "globals": "^16.0.0",
+    "nodemon": "^3.1.10"
+  }
+}
